@@ -4,6 +4,7 @@ Ask questions about the **Constitution of Pakistan 1973** and get answers ground
 
 Built by [Junaid Mohi Ud Din](https://junaid-portfolio-ruby.vercel.app/) · [GitHub](https://github.com/juni2003)
 
+
 ## Why this is not another PDF chatbot
 
 - **Real corpus, not a toy sample:** 846 verbatim chunks across 308 articles, from [PakLaw RAG](https://github.com/juni2003/paklaw-rag), whose dense-retrieval version measures **96% hit-rate@5 and 96% correctness** on a 25-question eval.
